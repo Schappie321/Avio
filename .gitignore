@@ -1,0 +1,6 @@
+# Local KiCad files
+.history/
+*-backups/
+*.kicad_prl
+*.lck
+fp-info-cache
