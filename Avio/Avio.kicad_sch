@@ -30,9 +30,9 @@
 		)
 		(uuid "1dbd6946-989a-4d7a-85cc-2f429d3131e4")
 	)
-	(text "Switched loads and front-panel controls"
+	(text "Optional switched loads and front-panel controls"
 		(exclude_from_sim no)
-		(at 17.78 106.68 0)
+		(at 17.78 113.03 0)
 		(effects
 			(font
 				(size 1.55 1.55)
@@ -107,7 +107,7 @@
 		)
 		(uuid "c76ad21b-8fd3-46be-b9c3-d4cc083ad9f0")
 	)
-	(text "J301 provides filtered AC. J701 and J721 switch DC loads. The front-panel inputs are on 09_Expansion."
+	(text "J301 provides filtered AC. J501 and J502 simulate two thermocouples from 0 to 100 mV."
 		(exclude_from_sim no)
 		(at 17.78 170.18 0)
 		(effects
@@ -516,6 +516,52 @@
 			(project "Avio"
 				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be"
 					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 17.78 90.17)
+		(size 73.66 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "e15b8546-f053-4ae5-af7c-c60240810213")
+		(property "Sheetname" "05_DAC"
+			(at 17.78 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.35 1.35)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "05_DAC.kicad_sch"
+			(at 17.78 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Avio"
+				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be"
+					(page "8")
 				)
 			)
 		)

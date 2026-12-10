@@ -10623,7 +10623,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47 µF / 100 V"
+		(property "Value" "56 µF / 80 V"
 			(at 335.34 49.16 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10634,7 +10634,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm"
+		(property "Footprint" "Capacitor_SMD:CP_Elec_10x12.5"
 			(at 332.74 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -10645,7 +10645,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://content.kemet.com/datasheets/KEM_A4088_A768.pdf"
 			(at 332.74 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -10656,7 +10656,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "KEMET A768MS566M1KLAE034, SMD aluminum polymer"
 			(at 332.74 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -13308,7 +13308,7 @@
 				)
 			)
 		)
-		(property "Value" "MKDS 1,5/3-5.08"
+		(property "Value" "Pin Header 1x03"
 			(at 165.99 66.37 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13318,7 +13318,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
 			(at 165.1 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -14710,7 +14710,7 @@
 				)
 			)
 		)
-		(property "Value" "MKDS 1,5/2-5.08"
+		(property "Value" "Pin Header 1x02"
 			(at 397.002 218.962 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14720,7 +14720,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 			(at 387.35 215.9 0)
 			(hide yes)
 			(show_name no)
