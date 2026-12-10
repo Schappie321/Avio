@@ -3397,16 +3397,6 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 274.32) (xy 93.98 279.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0ab5f305-9be6-45da-8268-1a03961d6412")
-	)
-	(wire
-		(pts
 			(xy 331.47 157.48) (xy 331.47 160.02)
 		)
 		(stroke
@@ -5064,16 +5054,6 @@
 			(justify left bottom)
 		)
 		(uuid "8ddb2b57-328a-46ad-8e74-1dbb335c4bec")
-	)
-	(label "DRV_BR_GATE"
-		(at 93.98 279.4 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "9634d8bd-a976-4ea3-9592-2fa78b7facbf")
 	)
 	(label "DRV_ISENSE_C"
 		(at 153.67 210.82 0)
@@ -7809,81 +7789,6 @@
 			(project "Avio"
 				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be/5c06717a-61ae-4b34-8e49-62640df05677"
 					(reference "U303")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 93.98 274.32 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "683b7dcb-c961-4a6b-9859-3d6957642567")
-		(property "Reference" "TP310"
-			(at 93.98 269.32 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.05 1.05)
-				)
-			)
-		)
-		(property "Value" "DRV_BR_GATE"
-			(at 93.98 270.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.05 1.05)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
-			(at 93.98 274.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.05 1.05)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 93.98 274.32 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 93.98 274.32 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "02819774-fb51-47a2-a599-94884ce4bde0")
-		)
-		(instances
-			(project "Avio"
-				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be/5c06717a-61ae-4b34-8e49-62640df05677"
-					(reference "TP310")
 					(unit 1)
 				)
 			)
