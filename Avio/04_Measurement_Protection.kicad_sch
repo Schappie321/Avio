@@ -5,7 +5,7 @@
 	(uuid "0b13d8f3-c72f-42b5-ba11-50704039e157")
 	(paper "A4")
 	(lib_symbols)
-	(text "Messung und Schutz"
+	(text "Measurement and protection"
 		(exclude_from_sim no)
 		(at 20.32 38.1 0)
 		(effects

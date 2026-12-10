@@ -4,1131 +4,229 @@
 	(generator_version "10.0")
 	(uuid "f09e6a85-fab3-401b-88b6-9e0255b257be")
 	(paper "A4")
-	(lib_symbols
-		(symbol "power:+12V"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "+12V"
-				(at 0 3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"+12V\""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "+12V_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "+12V_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "power:+12VA"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "+12VA"
-				(at 0 3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"+12VA\""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "+12VA_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "+12VA_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "power:+3V3"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "+3V3"
-				(at 0 3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"+3V3\""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "+3V3_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "+3V3_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "power:+5V"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "+5V"
-				(at 0 3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"+5V\""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "+5V_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "+5V_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "power:-12VA"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "-12VA"
-				(at 0 3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"-12VA\""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "-12VA_0_0"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "-12VA_0_1"
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 1.27) (xy 0.762 1.27) (xy 0 2.54) (xy -0.762 1.27) (xy 0 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "power:GND"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "GND"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "GND_0_1"
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "GND_1_1"
-				(pin power_in line
-					(at 0 0 270)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
+	(title_block
+		(title "AVIO | System overview")
 	)
-	(text "Analogausgänge"
+	(lib_symbols)
+	(text "AVIO | System overview"
 		(exclude_from_sim no)
-		(at 20.32 101.6 0)
+		(at 17.78 22.86 0)
 		(effects
 			(font
-				(size 1.52 1.52)
+				(size 2.7 2.7)
 			)
 			(justify left)
 		)
-		(uuid "28c4adbd-0fe7-4715-88dc-8df33b1573d7")
+		(uuid "182d6985-7460-49c5-95ec-2b7d7f7169b6")
 	)
-	(text "Option und Erweiterung"
+	(text "Potentiometer, switches and serial expansion"
 		(exclude_from_sim no)
-		(at 20.32 162.56 0)
+		(at 195.58 148.59 0)
 		(effects
 			(font
-				(size 1.52 1.52)
+				(size 1.12 1.12)
 			)
 			(justify left)
 		)
-		(uuid "7aa04a95-8908-44e3-887a-e4eaa0b845d4")
+		(uuid "1dbd6946-989a-4d7a-85cc-2f429d3131e4")
 	)
-	(text "Digitalausgänge"
+	(text "Switched loads and front-panel controls"
 		(exclude_from_sim no)
-		(at 20.32 132.08 0)
+		(at 17.78 106.68 0)
 		(effects
 			(font
-				(size 1.52 1.52)
+				(size 1.55 1.55)
 			)
 			(justify left)
 		)
-		(uuid "b4037429-e94a-4ba0-82b6-0c57af572c72")
+		(uuid "28fd9132-f06c-4a07-8d27-0c58ddd3574b")
 	)
-	(text "AVIO | Systemübersicht"
+	(text "500 mA DC load channel 3"
 		(exclude_from_sim no)
-		(at 20.32 22.86 0)
+		(at 106.68 148.59 0)
 		(effects
 			(font
-				(size 2.54 2.54)
+				(size 1.12 1.12)
 			)
 			(justify left)
 		)
-		(uuid "c31f47c6-d615-4e28-b365-f9b39b8f3316")
+		(uuid "6286e8b5-48cc-43c9-ba68-63daeb991ebd")
 	)
-	(text "Versorgung, Steuerung und Leistung"
+	(text "Bench driver for vintage aircraft instruments"
 		(exclude_from_sim no)
-		(at 20.32 38.1 0)
+		(at 17.78 30.48 0)
 		(effects
 			(font
-				(size 1.52 1.52)
+				(size 1.55 1.55)
 			)
 			(justify left)
 		)
-		(uuid "df50a218-ec07-4c8a-83a6-9c58da7076c2")
+		(uuid "63db0cc0-50af-486c-a5ed-bf97d00ae90d")
 	)
-	(symbol
-		(lib_id "power:GND")
-		(at 60.96 58.42 0)
-		(unit 1)
-		(body_style 1)
+	(text "12 V input, logic rails and 31.9 V DC bus"
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "60fdbd2e-32f0-4eb8-9ff7-722cfbf42822")
-		(property "Reference" "#PWR025"
-			(at 60.96 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
+		(at 17.78 78.74 0)
+		(effects
+			(font
+				(size 1.12 1.12)
 			)
+			(justify left)
 		)
-		(property "Value" "GND"
-			(at 60.96 63.5 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 60.96 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 60.96 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 60.96 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b9eaddf8-a666-4d04-8c7a-e7528e1dcdcd")
-		)
-		(instances
-			(project "Avio"
-				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be"
-					(reference "#PWR025")
-					(unit 1)
-				)
-			)
-		)
+		(uuid "77e7dca2-d180-4cd5-b922-3ae377b46952")
 	)
-	(symbol
-		(lib_id "power:-12VA")
-		(at 67.31 58.42 180)
-		(unit 1)
-		(body_style 1)
+	(text "500 mA DC load channel 1"
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "da76d037-f76b-44af-8fb8-bb1ebf27c765")
-		(property "Reference" "#PWR021"
-			(at 67.31 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
+		(at 17.78 148.59 0)
+		(effects
+			(font
+				(size 1.12 1.12)
 			)
+			(justify left)
 		)
-		(property "Value" "-12VA"
-			(at 67.31 63.5 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 67.31 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 67.31 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"-12VA\""
-			(at 67.31 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a8acf993-c194-486a-8de6-5b12464f35f1")
-		)
-		(instances
-			(project "Avio"
-				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be"
-					(reference "#PWR021")
-					(unit 1)
-				)
-			)
-		)
+		(uuid "a6b50c7d-8797-4fba-bd84-d1f42cfe3975")
 	)
-	(symbol
-		(lib_id "power:+12VA")
-		(at 64.77 45.72 0)
-		(unit 1)
-		(body_style 1)
+	(text "Nano ESP32, SPI, PWM and monitoring"
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "df93bc46-bfc5-4e2e-97f5-65a811f03cad")
-		(property "Reference" "#PWR018"
-			(at 64.77 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
+		(at 106.68 78.74 0)
+		(effects
+			(font
+				(size 1.12 1.12)
 			)
+			(justify left)
 		)
-		(property "Value" "+12VA"
-			(at 64.77 40.64 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 64.77 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 64.77 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+12VA\""
-			(at 64.77 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7fa81051-77e2-42df-b327-281883ab4524")
-		)
-		(instances
-			(project "Avio"
-				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be"
-					(reference "#PWR018")
-					(unit 1)
-				)
-			)
-		)
+		(uuid "aa574b83-718d-4788-b194-41d09de17350")
 	)
-	(sheet
-		(at 203.2 45.72)
-		(size 50.8 12.7)
+	(text "Filtered AC output and brake chopper"
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
+		(at 195.58 78.74 0)
+		(effects
+			(font
+				(size 1.12 1.12)
+			)
+			(justify left)
+		)
+		(uuid "c76ad21b-8fd3-46be-b9c3-d4cc083ad9f0")
+	)
+	(text "J301 provides filtered AC. J701 and J721 switch DC loads. The front-panel inputs are on 09_Expansion."
+		(exclude_from_sim no)
+		(at 17.78 170.18 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left)
+		)
+		(uuid "d03c01ec-4e27-430a-a2e1-2120853f8991")
+	)
+	(text "Power, control and AC drive"
+		(exclude_from_sim no)
+		(at 17.78 46.99 0)
+		(effects
+			(font
+				(size 1.55 1.55)
+			)
+			(justify left)
+		)
+		(uuid "f41fc616-26f9-4bb5-b5dd-9fd2daa00a6d")
+	)
+	(text "First AC bench test: 15 V RMS line-to-line, 250 mA line current, 400 Hz output, 20 kHz PWM."
+		(exclude_from_sim no)
+		(at 17.78 176.53 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left)
+		)
+		(uuid "f5726177-db03-4007-88c0-6f8422cf4a6a")
+	)
+	(polyline
+		(pts
+			(xy 17.78 161.29) (xy 276.86 161.29)
+		)
 		(stroke
 			(width 0.254)
-			(type solid)
+			(type default)
 		)
-		(fill
-			(color 0 0 0 0)
+		(uuid "64fc0ceb-951c-4687-802f-fe65754ffce6")
+	)
+	(polyline
+		(pts
+			(xy 17.78 36.83) (xy 276.86 36.83)
 		)
-		(uuid "2fab935c-86d6-4087-860d-72ac3534c726")
-		(property "Sheetname" "04_Measurement_Protection"
-			(at 203.2 44.45 0)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(uuid "9e5ee039-398f-45d6-ae00-5972f2faa507")
+	)
+	(wire
+		(pts
+			(xy 50.8 127) (xy 50.8 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "adc305ce-0e4a-4b0c-a4db-063046e0cddd")
+	)
+	(wire
+		(pts
+			(xy 139.7 127) (xy 139.7 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4a570ac-2360-4f3b-adfa-357039f7b583")
+	)
+	(global_label "DOUT_3_CMD"
+		(shape input)
+		(at 139.7 121.92 90)
+		(effects
+			(font
+				(size 1.03 1.03)
+			)
+			(justify left)
+		)
+		(uuid "a8d394a1-493f-4426-8418-f8cd533fc283")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 139.7 121.92 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.05 1.05)
 				)
-				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "04_Measurement_Protection.kicad_sch"
-			(at 203.2 59.69 0)
+	)
+	(global_label "DOUT_1_CMD"
+		(shape input)
+		(at 50.8 121.92 90)
+		(effects
+			(font
+				(size 1.03 1.03)
+			)
+			(justify left)
+		)
+		(uuid "c365232b-6192-4730-b307-39b85c1bd1de")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 50.8 121.92 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "Avio"
-				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be"
-					(page "5")
+					(size 1.05 1.05)
 				)
 			)
 		)
 	)
 	(sheet
-		(at 20.32 139.7)
-		(size 50.8 12.7)
+		(at 17.78 127)
+		(size 73.66 15.24)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -1142,39 +240,49 @@
 		)
 		(uuid "417171ce-a36d-4b38-bcf6-43f78efe600c")
 		(property "Sheetname" "07_DigitalOutput_CH1"
-			(at 20.32 138.43 0)
+			(at 17.78 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.35 1.35)
 				)
 				(justify left bottom)
 			)
 		)
 		(property "Sheetfile" "07_DigitalOutput.kicad_sch"
-			(at 20.32 153.67 0)
+			(at 17.78 143.51 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 				(justify left top)
+			)
+		)
+		(pin "CMD" input
+			(at 50.8 127 90)
+			(uuid "b356beb0-9c13-42c7-820c-da2973f2f0f2")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
 			)
 		)
 		(instances
 			(project "Avio"
 				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be"
-					(page "11")
+					(page "5")
 				)
 			)
 		)
-	 (pin "CMD" input (at 45.72 139.70 90) (uuid "fdebde82-5536-4034-9e76-cbd473bbcaf8") (effects (font (size 1.1 1.1)) (justify left)))
 	)
 	(sheet
-		(at 81.28 170.18)
-		(size 50.8 12.7)
+		(at 195.58 127)
+		(size 73.66 15.24)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -1188,323 +296,24 @@
 		)
 		(uuid "55b7d462-a8b1-48ad-9dd1-abbf3e97db12")
 		(property "Sheetname" "09_Expansion"
-			(at 81.28 168.91 0)
+			(at 195.58 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.35 1.35)
 				)
 				(justify left bottom)
 			)
 		)
 		(property "Sheetfile" "09_Expansion.kicad_sch"
-			(at 81.28 184.15 0)
+			(at 195.58 143.51 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "Avio"
-				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be"
-					(page "16")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 142.24 45.72)
-		(size 50.8 12.7)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(stroke
-			(width 0.254)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "5c06717a-61ae-4b34-8e49-62640df05677")
-		(property "Sheetname" "03_ThreePhase"
-			(at 142.24 44.45 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "03_ThreePhase.kicad_sch"
-			(at 142.24 59.69 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "Avio"
-				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be"
-					(page "4")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 203.2 109.22)
-		(size 50.8 12.7)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(stroke
-			(width 0.254)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "5e208d73-50e2-498c-be71-cfc4b3c913d2")
-		(property "Sheetname" "06_AnalogOutput_CH4"
-			(at 203.2 107.95 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "06_AnalogOutput.kicad_sch"
-			(at 203.2 123.19 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "Avio"
-				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be"
-					(page "10")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 20.32 45.72)
-		(size 50.8 12.7)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(stroke
-			(width 0.254)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "7e07d14f-0a74-4037-be37-ac42a1856450")
-		(property "Sheetname" "01_Power"
-			(at 20.32 44.45 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "01_Power.kicad_sch"
-			(at 20.32 59.69 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "GND" input
-			(at 60.96 58.42 270)
-			(uuid "a1606215-d69b-419b-beff-155e8913cf65")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "+12VA" input
-			(at 64.77 45.72 90)
-			(uuid "3e95ee96-17b8-4e07-9a85-8df0ecd22b32")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "-12VA" input
-			(at 67.31 58.42 270)
-			(uuid "2edb0e05-2915-47e6-93fd-7e4608efd7f6")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(instances
-			(project "Avio"
-				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be"
-					(page "2")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 142.24 109.22)
-		(size 50.8 12.7)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(stroke
-			(width 0.254)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "8354f03f-8af9-46f5-b387-02bc2e53df11")
-		(property "Sheetname" "06_AnalogOutput_CH3"
-			(at 142.24 107.95 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "06_AnalogOutput.kicad_sch"
-			(at 142.24 123.19 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "Avio"
-				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be"
-					(page "9")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 81.28 139.7)
-		(size 50.8 12.7)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(stroke
-			(width 0.254)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "853d4b3e-01bb-4368-9ec9-e0ff0d2e3ce6")
-		(property "Sheetname" "07_DigitalOutput_CH2"
-			(at 81.28 138.43 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "07_DigitalOutput_Reserve.kicad_sch"
-			(at 81.28 153.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "Avio"
-				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be"
-					(page "12")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 20.32 109.22)
-		(size 50.8 12.7)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(stroke
-			(width 0.254)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "a8c72cf1-ffa8-433a-a7fe-3ec895633c03")
-		(property "Sheetname" "06_AnalogOutput_CH1"
-			(at 20.32 107.95 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "06_AnalogOutput.kicad_sch"
-			(at 20.32 123.19 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 				(justify left top)
 			)
@@ -1518,8 +327,8 @@
 		)
 	)
 	(sheet
-		(at 81.28 109.22)
-		(size 50.8 12.7)
+		(at 195.58 57.15)
+		(size 73.66 15.24)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -1531,25 +340,26 @@
 		(fill
 			(color 0 0 0 0)
 		)
-		(uuid "ac3758df-6c39-46d6-af8f-8792ca15191f")
-		(property "Sheetname" "06_AnalogOutput_CH2"
-			(at 81.28 107.95 0)
+		(uuid "5c06717a-61ae-4b34-8e49-62640df05677")
+		(property "Sheetname" "03_ThreePhase"
+			(at 195.58 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.35 1.35)
 				)
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "06_AnalogOutput.kicad_sch"
-			(at 81.28 123.19 0)
+		(property "Sheetfile" "03_ThreePhase.kicad_sch"
+			(at 195.58 73.66 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 				(justify left top)
 			)
@@ -1557,14 +367,14 @@
 		(instances
 			(project "Avio"
 				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be"
-					(page "8")
+					(page "4")
 				)
 			)
 		)
 	)
 	(sheet
-		(at 20.32 68.58)
-		(size 50.8 12.7)
+		(at 17.78 57.15)
+		(size 73.66 15.24)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -1576,25 +386,26 @@
 		(fill
 			(color 0 0 0 0)
 		)
-		(uuid "c4deff0c-fc6a-4397-b922-c9ca7becbbda")
-		(property "Sheetname" "05_DAC"
-			(at 20.32 67.31 0)
+		(uuid "7e07d14f-0a74-4037-be37-ac42a1856450")
+		(property "Sheetname" "01_Power"
+			(at 17.78 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.35 1.35)
 				)
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "05_DAC.kicad_sch"
-			(at 20.32 82.55 0)
+		(property "Sheetfile" "01_Power.kicad_sch"
+			(at 17.78 73.66 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 				(justify left top)
 			)
@@ -1602,59 +413,14 @@
 		(instances
 			(project "Avio"
 				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be"
-					(page "6")
+					(page "2")
 				)
 			)
 		)
 	)
 	(sheet
-		(at 203.2 139.7)
-		(size 50.8 12.7)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(stroke
-			(width 0.254)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "c86a64a6-1108-4a5c-babf-53cdbc5fb5cd")
-		(property "Sheetname" "07_DigitalOutput_CH4"
-			(at 203.2 138.43 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "07_DigitalOutput_Reserve.kicad_sch"
-			(at 203.2 153.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "Avio"
-				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be"
-					(page "14")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 142.24 139.7)
-		(size 50.8 12.7)
+		(at 106.68 127)
+		(size 73.66 15.24)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -1668,39 +434,49 @@
 		)
 		(uuid "d69ee93e-114e-4284-852c-1f792d59b7f3")
 		(property "Sheetname" "07_DigitalOutput_CH3"
-			(at 142.24 138.43 0)
+			(at 106.68 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.35 1.35)
 				)
 				(justify left bottom)
 			)
 		)
 		(property "Sheetfile" "07_DigitalOutput.kicad_sch"
-			(at 142.24 153.67 0)
+			(at 106.68 143.51 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 				(justify left top)
+			)
+		)
+		(pin "CMD" input
+			(at 139.7 127 90)
+			(uuid "cc64c032-dbb6-4b0f-a686-f9dc4f157021")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
 			)
 		)
 		(instances
 			(project "Avio"
 				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be"
-					(page "13")
+					(page "6")
 				)
 			)
 		)
-	 (pin "CMD" input (at 167.64 139.70 90) (uuid "c7f64579-1508-402e-8b52-a4e5c1611d95") (effects (font (size 1.1 1.1)) (justify left)))
 	)
 	(sheet
-		(at 81.28 45.72)
-		(size 50.8 12.7)
+		(at 106.68 57.15)
+		(size 73.66 15.24)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -1714,23 +490,24 @@
 		)
 		(uuid "f25df91e-27a8-4b4f-8b00-3926a239f30d")
 		(property "Sheetname" "02_MCU"
-			(at 81.28 44.45 0)
+			(at 106.68 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.35 1.35)
 				)
 				(justify left bottom)
 			)
 		)
 		(property "Sheetfile" "02_MCU.kicad_sch"
-			(at 81.28 59.69 0)
+			(at 106.68 73.66 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 				(justify left top)
 			)
@@ -1743,60 +520,10 @@
 			)
 		)
 	)
-	(sheet
-		(at 20.32 170.18)
-		(size 50.8 12.7)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(stroke
-			(width 0.254)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "fb8373b9-a679-4bf1-b584-8f34f699f589")
-		(property "Sheetname" "08_Resistance"
-			(at 20.32 168.91 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "08_Resistance.kicad_sch"
-			(at 20.32 184.15 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "Avio"
-				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be"
-					(page "15")
-				)
-			)
-		)
-	)
 	(sheet_instances
 		(path "/"
 			(page "1")
 		)
 	)
 	(embedded_fonts no)
-
-(wire (pts (xy 167.64 139.70) (xy 167.64 134.62)) (stroke (width 0) (type default)) (uuid "7c1090f7-f5b1-4e5d-9a0d-0e5482985d85"))
-(global_label "DOUT_3_CMD" (shape input) (at 167.64 134.62 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "41b4dfe0-becf-4824-bee5-18e50fd59c82") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 167.64 134.62 0) (hide yes) (effects (font (size 1.05 1.05)) )))
-(wire (pts (xy 45.72 139.70) (xy 45.72 134.62)) (stroke (width 0) (type default)) (uuid "d36133ec-f4a0-48bd-a348-d0a02642d00c"))
-(global_label "DOUT_1_CMD" (shape input) (at 45.72 134.62 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "b94c3f9b-71bf-4e1d-8b23-9e47c4398db5") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 45.72 134.62 0) (hide yes) (effects (font (size 1.05 1.05)) )))
 )

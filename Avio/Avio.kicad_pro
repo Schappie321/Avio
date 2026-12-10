@@ -680,48 +680,12 @@
       "03_ThreePhase"
     ],
     [
-      "2fab935c-86d6-4087-860d-72ac3534c726",
-      "04_Measurement_Protection"
-    ],
-    [
-      "c4deff0c-fc6a-4397-b922-c9ca7becbbda",
-      "05_DAC"
-    ],
-    [
-      "a8c72cf1-ffa8-433a-a7fe-3ec895633c03",
-      "06_AnalogOutput_CH1"
-    ],
-    [
-      "ac3758df-6c39-46d6-af8f-8792ca15191f",
-      "06_AnalogOutput_CH2"
-    ],
-    [
-      "8354f03f-8af9-46f5-b387-02bc2e53df11",
-      "06_AnalogOutput_CH3"
-    ],
-    [
-      "5e208d73-50e2-498c-be71-cfc4b3c913d2",
-      "06_AnalogOutput_CH4"
-    ],
-    [
       "417171ce-a36d-4b38-bcf6-43f78efe600c",
       "07_DigitalOutput_CH1"
     ],
     [
-      "853d4b3e-01bb-4368-9ec9-e0ff0d2e3ce6",
-      "07_DigitalOutput_CH2"
-    ],
-    [
       "d69ee93e-114e-4284-852c-1f792d59b7f3",
       "07_DigitalOutput_CH3"
-    ],
-    [
-      "c86a64a6-1108-4a5c-babf-53cdbc5fb5cd",
-      "07_DigitalOutput_CH4"
-    ],
-    [
-      "fb8373b9-a679-4bf1-b584-8f34f699f589",
-      "08_Resistance"
     ],
     [
       "55b7d462-a8b1-48ad-9dd1-abbf3e97db12",

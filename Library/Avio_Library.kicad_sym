@@ -4637,7 +4637,7 @@
         )
       )
     )
-    (property "Description" "AVIO: 31,9-V-Zwischenkreis der Dreiphasenbrücke"
+    (property "Description" "AVIO 31.9 V DC bus for the three-phase bridge"
       (at 0 0 0)
       (show_name no)
       (do_not_autoplace no)

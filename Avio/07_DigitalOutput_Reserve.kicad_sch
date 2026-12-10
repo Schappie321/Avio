@@ -5,7 +5,7 @@
 	(uuid "040eb52a-e07c-49a1-ad64-895cb2e1b281")
 	(paper "A4")
 	(lib_symbols)
-	(text "Reserve / geplanter Digitalausgang"
+	(text "Reserved digital output"
 		(exclude_from_sim no)
 		(at 20.32 38.1 0)
 		(effects

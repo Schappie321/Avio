@@ -704,7 +704,7 @@
 					)
 				)
 			)
-			(property "Description" "AVIO: 31,9-V-Zwischenkreis der Dreiphasenbrücke"
+			(property "Description" "AVIO 31.9 V DC bus for the three-phase bridge"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2054,7 +2054,7 @@
 		)
 		(uuid "bacdf7a6-e37a-4ecd-b47f-50ae6ae69d10")
 	)
-	(text "31,9 V → 1,99 V; RC-Tiefpass ≈ 170 Hz."
+	(text "31.9 V → 1.99 V. RC low-pass ≈ 170 Hz."
 		(exclude_from_sim no)
 		(at 289 100 0)
 		(effects
@@ -2065,7 +2065,7 @@
 		)
 		(uuid "090b1f9a-c21e-46cf-aaee-d2aca68f52f3")
 	)
-	(text "Zwischenkreisüberwachung / A0"
+	(text "DC-bus monitoring / A0"
 		(exclude_from_sim no)
 		(at 286 35 0)
 		(effects
@@ -2076,7 +2076,7 @@
 		)
 		(uuid "12cf1754-6b15-4393-8895-a6c4d4d3a244")
 	)
-	(text "Versorgung | 12 V vom AVIO-Eingang"
+	(text "Power | 12 V from the AVIO input"
 		(exclude_from_sim no)
 		(at 154.94 40.64 0)
 		(effects
@@ -2087,7 +2087,7 @@
 		)
 		(uuid "17106084-7a6f-4680-a50d-b13666d708ba")
 	)
-	(text "D2/D3/D4: synchrones 3-PWM über MCPWM."
+	(text "D2/D3/D4: synchronized 3-PWM via MCPWM."
 		(exclude_from_sim no)
 		(at 22.86 149.86 0)
 		(effects
@@ -2098,7 +2098,7 @@
 		)
 		(uuid "174cd66e-385a-443d-8936-6a8172b49faa")
 	)
-	(text "Messpads / SPI"
+	(text "SPI test pads"
 		(exclude_from_sim no)
 		(at 286 157 0)
 		(effects
@@ -2109,7 +2109,7 @@
 		)
 		(uuid "18af6aa7-dd6c-41c7-a14e-64055249f0a0")
 	)
-	(text "Schnittstellen | GPIO-Logik 3,3 V"
+	(text "Interfaces | 3.3 V logic"
 		(exclude_from_sim no)
 		(at 22.86 138.43 0)
 		(effects
@@ -2120,7 +2120,7 @@
 		)
 		(uuid "273ec5a9-9a8b-460a-894e-9ae4016e0126")
 	)
-	(text "DRV und DAC teilen SPI. Chip-Selects bleiben getrennt."
+	(text "The bridge shares SPI with the planned DAC. Each has a separate chip select."
 		(exclude_from_sim no)
 		(at 22.86 162.56 0)
 		(effects
@@ -2131,7 +2131,7 @@
 		)
 		(uuid "2a49ff54-5bda-4a5d-b89f-0196e4540dbc")
 	)
-	(text "A6/A7: aufbereitete ADC-Signale. A4/A5: 3,3-V-I²C für Erweiterung."
+	(text "A6/A7: current-sense ADC inputs. A4/A5: 3.3 V I²C expansion."
 		(exclude_from_sim no)
 		(at 22.86 181.61 0)
 		(effects
@@ -2142,7 +2142,7 @@
 		)
 		(uuid "2ad30d83-2709-4282-a951-73b8bce1b5bc")
 	)
-	(text "Startzustände | 3,3-V-Peripherie"
+	(text "Power-up states | 3.3 V peripherals"
 		(exclude_from_sim no)
 		(at 154.94 92.71 0)
 		(effects
@@ -2153,7 +2153,7 @@
 		)
 		(uuid "524dab79-18d0-440c-9df5-f7daa8837080")
 	)
-	(text "A3: etwa 2,5 V bei AVIO +5 V. Im USB-Alleinbetrieb Peripherie-IOs hochohmig halten."
+	(text "A3 reads about 2.5 V when AVIO +5 V is on. Keep peripheral I/O high impedance on USB power alone."
 		(exclude_from_sim no)
 		(at 22.86 195.58 0)
 		(effects
@@ -2164,7 +2164,7 @@
 		)
 		(uuid "5568ca15-752d-4f84-828e-3cfd38d03a1a")
 	)
-	(text "DRV_OFF = High und nSLEEP = Low bis zur Initialisierung der Brücke."
+	(text "Keep DRV_OFF high and nSLEEP low until bridge initialization."
 		(exclude_from_sim no)
 		(at 154.94 125.73 0)
 		(effects
@@ -2175,7 +2175,7 @@
 		)
 		(uuid "6bb750f3-076a-4ea9-a47d-9974213b8d63")
 	)
-	(text "USB-C, Reset und Boot-Beschaltung befinden sich auf dem Nano."
+	(text "USB-C, reset and boot circuitry are on the Nano module."
 		(exclude_from_sim no)
 		(at 154.94 87.63 0)
 		(effects
@@ -2197,7 +2197,7 @@
 		)
 		(uuid "94a3d7fe-6bb9-4f15-8ffc-e08fcb0082f9")
 	)
-	(text "Messpads / MCU-Versorgung"
+	(text "MCU supply test pads"
 		(exclude_from_sim no)
 		(at 286 114 0)
 		(effects
@@ -2208,7 +2208,7 @@
 		)
 		(uuid "94c2aba9-681b-4adf-ad1c-b1be7351ac6e")
 	)
-	(text "Beim Layout Antennenbereich freihalten und USB-C zugänglich platzieren."
+	(text "Keep copper clear of the antenna and allow access to USB-C."
 		(exclude_from_sim no)
 		(at 22.86 187.96 0)
 		(effects
@@ -2219,7 +2219,7 @@
 		)
 		(uuid "9ad5933c-bdb5-40fc-9d67-9c96764dfeea")
 	)
-	(text "DRV8316R zuerst per SPI auf 3-PWM stellen und erst dann freigeben."
+	(text "Configure the DRV8316R for 3-PWM over SPI before enabling the outputs."
 		(exclude_from_sim no)
 		(at 22.86 156.21 0)
 		(effects
@@ -2230,7 +2230,7 @@
 		)
 		(uuid "9ee0e89d-70db-4a3c-a0fa-9b41d4e2cdf1")
 	)
-	(text "Erkennung | AVIO-5-V-Schiene"
+	(text "AVIO +5 V detection"
 		(exclude_from_sim no)
 		(at 154.94 132.08 0)
 		(effects
@@ -2241,7 +2241,7 @@
 		)
 		(uuid "d13c80e7-0657-47b1-a9c4-670ffd3a0cbd")
 	)
-	(text "D201 sperrt Rückspeisung vom Nano-USB in das AVIO-12-V-Netz."
+	(text "D201 blocks reverse current from Nano USB into the AVIO 12 V rail."
 		(exclude_from_sim no)
 		(at 154.94 82.55 0)
 		(effects
@@ -2263,7 +2263,7 @@
 		)
 		(uuid "d514a943-b82f-4534-8b64-e092824f93b6")
 	)
-	(text "DOUT_1/3/4: Ausgänge für 07_DigitalOutput. DOUT_2 über Erweiterung neu zuordnen."
+	(text "DOUT_1 and DOUT_3 drive the two installed load channels. DOUT_4 is reserved."
 		(exclude_from_sim no)
 		(at 22.86 175.26 0)
 		(effects
@@ -2274,7 +2274,7 @@
 		)
 		(uuid "e1fc02af-c3f6-4ab3-a0e0-35cf6605181a")
 	)
-	(text "DAC80504: VDD an AVIO +5 V, VIO an AVIO +3V3."
+	(text "Planned DAC80504: VDD on AVIO +5 V, VIO on AVIO +3V3."
 		(exclude_from_sim no)
 		(at 22.86 168.91 0)
 		(effects
@@ -2285,7 +2285,7 @@
 		)
 		(uuid "ee72659e-daaf-43fa-8883-dd30e552a626")
 	)
-	(text "GPIO1 / ADC1: U(VDC_BRIDGE) = 16 × U(A0)."
+	(text "GPIO1 / ADC1: V(VDC_BRIDGE) = 16 × V(A0)."
 		(exclude_from_sim no)
 		(at 289 96 0)
 		(effects

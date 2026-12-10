@@ -5,7 +5,7 @@
 	(uuid "015e2c21-c53a-47ee-951d-1405e2a51563")
 	(paper "A4")
 	(lib_symbols)
-	(text "Widerstandsfunktion / optional"
+	(text "Optional resistance simulation"
 		(exclude_from_sim no)
 		(at 20.32 38.1 0)
 		(effects

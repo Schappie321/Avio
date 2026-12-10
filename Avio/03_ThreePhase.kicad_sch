@@ -1692,7 +1692,7 @@
 					)
 				)
 			)
-			(property "Description" "AVIO: 31,9-V-Zwischenkreis der Dreiphasenbrücke"
+			(property "Description" "AVIO 31.9 V DC bus for the three-phase bridge"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3683,7 +3683,7 @@
 		)
 		(uuid "c3ed78f0-6640-414d-80c3-6b3c496b1c42")
 	)
-	(text "Messpads / Freigabe und Strommessung"
+	(text "Test pads / enable and current sense"
 		(exclude_from_sim no)
 		(at 17 249 0)
 		(effects
@@ -3694,7 +3694,7 @@
 		)
 		(uuid "19f63d7a-affc-4686-b635-9863a29928ec")
 	)
-	(text "Reset: DRV_OFF = 1, INLx = 0.\nINHx auf 0 setzen, SPI auf 3× PWM mit CSA.\nDanach DRV_OFF = 0 zur Freigabe.\nnFAULT-Pull-up liegt auf 02_MCU."
+	(text "At reset, DRV_OFF = 1 and INLx = 0.\nSet INHx low and select 3-PWM with CSA over SPI.\nSet DRV_OFF low to enable the bridge.\nThe nFAULT pull-up is on 02_MCU."
 		(exclude_from_sim no)
 		(at 119 140 0)
 		(effects
@@ -3705,7 +3705,7 @@
 		)
 		(uuid "27025d28-56fb-4627-8b8d-a07c58f98d6b")
 	)
-	(text "SOx misst Low-Side-Strom. ADC im passenden PWM-Zeitfenster auslösen."
+	(text "SOx measures low-side current. Sample the ADC at the appropriate PWM instant."
 		(exclude_from_sim no)
 		(at 19 236 0)
 		(effects
@@ -3716,7 +3716,7 @@
 		)
 		(uuid "3e5d98cf-90a4-4513-9c70-9ed300ece131")
 	)
-	(text "LC-Ausgangsfilter und Instrumentenklemme"
+	(text "LC output filter and instrument connector"
 		(exclude_from_sim no)
 		(at 201 143 0)
 		(effects
@@ -3738,7 +3738,7 @@
 		)
 		(uuid "53598b23-c074-4fb4-874e-101f6fd5afac")
 	)
-	(text "Freigabe und SPI"
+	(text "Enable and SPI"
 		(exclude_from_sim no)
 		(at 17 122 0)
 		(effects
@@ -3749,7 +3749,7 @@
 		)
 		(uuid "710c2afb-d97d-4ea5-8c76-3a69a9c8b14a")
 	)
-	(text "Zwischenkreis und Ladungspumpe"
+	(text "DC bus and charge pump"
 		(exclude_from_sim no)
 		(at 201 31 0)
 		(effects
@@ -3760,7 +3760,7 @@
 		)
 		(uuid "790a993a-c9d8-41ad-a9cb-be59a2024fb1")
 	)
-	(text "C301–C306 direkt an VM/PGND. C308 an CP–VM, C309 an CPH–CPL."
+	(text "Place C301–C306 at VM/PGND, C308 across CP–VM and C309 across CPH–CPL."
 		(exclude_from_sim no)
 		(at 203 73 0)
 		(effects
@@ -3771,7 +3771,7 @@
 		)
 		(uuid "817881ad-93c7-4427-aac1-b7b1ab99c947")
 	)
-	(text "Δ-Filter: 100 nF ∥ 3,3 µF je Leiterpaar; 3,3 Ω / 3 W zur Dämpfung je Phase."
+	(text "Delta filter: 100 nF + 3.3 µF per line pair, with a 3.3 Ω / 3 W damping resistor per phase."
 		(exclude_from_sim no)
 		(at 272 143 0)
 		(effects
@@ -3782,7 +3782,7 @@
 		)
 		(uuid "92d33a57-4ea8-490a-a0b7-79a0fac8a505")
 	)
-	(text "Strommessung / synchron zur PWM"
+	(text "PWM-synchronized current sensing"
 		(exclude_from_sim no)
 		(at 17 171 0)
 		(effects
@@ -3793,7 +3793,7 @@
 		)
 		(uuid "9d231f65-5255-434d-8e28-393bb6a0d518")
 	)
-	(text "GND/EP: kurze Rückwege\nund thermische Vias\ngemäß TI-Layout."
+	(text "GND/EP: short return paths\nand thermal vias per TI layout."
 		(exclude_from_sim no)
 		(at 140 90 0)
 		(effects
@@ -3804,7 +3804,7 @@
 		)
 		(uuid "a6d3a00f-e496-4779-95f5-09b08cf8494a")
 	)
-	(text "PWM vor LC-Filter"
+	(text "PWM before the LC filter"
 		(exclude_from_sim no)
 		(at 94 103 0)
 		(effects
@@ -3815,7 +3815,7 @@
 		)
 		(uuid "ac95f546-01d8-4085-98a0-89dcd41a684d")
 	)
-	(text "J302: 68 Ω / 25 W, extern und gekühlt.\nSchaltschwellen nominal ≈ 33,8 V ein / 33,2 V aus.\nKlemmdynamik mit der realen Last prüfen; benötigt +5 V."
+	(text "J302: external 68 Ω / 25 W resistor with cooling.\nNominal thresholds: 33.8 V on and 33.2 V off.\nVerify clamping with the load. Requires +5 V."
 		(exclude_from_sim no)
 		(at 204 244 0)
 		(effects
@@ -3826,7 +3826,7 @@
 		)
 		(uuid "b25fb0cc-3a3b-4ee5-92a9-ac2f2e003503")
 	)
-	(text "AVDD, VREF und interner Buck"
+	(text "AVDD, VREF and internal buck converter"
 		(exclude_from_sim no)
 		(at 201 91 0)
 		(effects
@@ -3837,7 +3837,7 @@
 		)
 		(uuid "b922dc0e-88b8-4b6c-80a8-a4dd5acb971d")
 	)
-	(text "DRV_AVDD versorgt VREF.\nDRV_VBK bleibt lokal."
+	(text "DRV_AVDD feeds VREF.\nDRV_VBK stays local."
 		(exclude_from_sim no)
 		(at 344 110 0)
 		(effects
@@ -3848,7 +3848,7 @@
 		)
 		(uuid "ba863e0a-93a0-44dc-badc-3032631cacd9")
 	)
-	(text "3 Phasen: A / B / C  •  1 Phase: A–B, Klemme C frei  •  2 Phasen mit gemeinsamem Knoten: A–C / B–C.\nC ist eine aktiv geschaltete Phase. Filter wirkt zwischen den Leitungen. Instrument ohne GND-Anschluss betreiben.\nErsttest: 15 V RMS L–L / 250 mA Leiterstrom / 400 Hz / 20 kHz PWM. Mit Ersatzlast langsam anfahren."
+	(text "Three-phase: A/B/C. Single-phase: A–B, leave terminal C open. Shared-return two-phase: A–C and B–C.\nC is a switching phase. The filter acts line-to-line. Keep the instrument leads floating from GND.\nFirst test: 15 V RMS L–L, 250 mA line current, 400 Hz output and 20 kHz PWM. Ramp up into a dummy load."
 		(exclude_from_sim no)
 		(at 203.2 183.5 0)
 		(effects
@@ -3859,7 +3859,7 @@
 		)
 		(uuid "c9d5a4d2-f93f-46a1-8d76-5555691c37dc")
 	)
-	(text "B6-Brücke und Schnittstellen"
+	(text "Three-phase bridge and interfaces"
 		(exclude_from_sim no)
 		(at 17 31 0)
 		(effects
@@ -3870,7 +3870,7 @@
 		)
 		(uuid "d3b23ddb-6255-427b-8762-dfe906ab6df5")
 	)
-	(text "Zwischenkreis-Bremschopper / externer Lastwiderstand"
+	(text "DC-bus brake chopper / external resistor"
 		(exclude_from_sim no)
 		(at 201 199 0)
 		(effects
@@ -3881,7 +3881,7 @@
 		)
 		(uuid "dc9fc159-ee4b-4d29-a23d-5e04685bdd86")
 	)
-	(text "AVIO-Prüfstand  •  31,9 V Zwischenkreis  •  Zielbereich bis 20 V Leiter–Leiter RMS"
+	(text "AVIO bench driver | 31.9 V DC bus | Design target up to 20 V RMS line-to-line"
 		(exclude_from_sim no)
 		(at 14 21 0)
 		(effects
@@ -3892,7 +3892,7 @@
 		)
 		(uuid "e010de5d-761d-40c1-ba39-497fd00292c9")
 	)
-	(text "03_ThreePhase  /  Instrumentenantrieb"
+	(text "03_ThreePhase / instrument drive"
 		(exclude_from_sim no)
 		(at 14 15 0)
 		(effects

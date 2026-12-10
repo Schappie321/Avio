@@ -1749,7 +1749,7 @@
 					)
 				)
 			)
-			(property "Description" "AVIO: 31,9-V-Zwischenkreis der Dreiphasenbrücke"
+			(property "Description" "AVIO 31.9 V DC bus for the three-phase bridge"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4137,7 +4137,7 @@
 		)
 		(uuid "15db2474-17b8-4398-bf89-34a6ff6340be")
 	)
-	(text "04   Abwärtsregler | +5V"
+	(text "Buck regulator | +5 V"
 		(exclude_from_sim no)
 		(at 248.92 92.71 0)
 		(effects
@@ -4148,7 +4148,7 @@
 		)
 		(uuid "25d18b77-fb9a-4616-b5b3-2150d9599e8f")
 	)
-	(text "01   12 V / 1,7 A | Eingang und Verpolschutz"
+	(text "12 V / 1.7 A input and reverse-polarity protection"
 		(exclude_from_sim no)
 		(at 19.05 29.21 0)
 		(effects
@@ -4159,7 +4159,7 @@
 		)
 		(uuid "3d0e9e2b-6cf3-4da0-8aa9-65a11517981f")
 	)
-	(text "02   Zwischenkreis | Boost auf 31,9 V"
+	(text "DC bus | 31.9 V boost converter"
 		(exclude_from_sim no)
 		(at 19.05 82.55 0)
 		(effects
@@ -4170,7 +4170,7 @@
 		)
 		(uuid "4cd4ef92-5d22-4695-888b-5fecfccafea9")
 	)
-	(text "05   Bipolare Analogversorgung | +11,97 V / -12,13 V"
+	(text "Bipolar analog supply | +11.97 V / -12.13 V"
 		(exclude_from_sim no)
 		(at 87.63 236.22 0)
 		(effects
@@ -4192,7 +4192,7 @@
 		)
 		(uuid "5b7fef6a-43d1-47e0-9847-5c3d52e5c9b8")
 	)
-	(text "Zwischenkreispuffer | 100 uF Low-ESR + 2 x 2,2 uF Keramik"
+	(text "DC-bus capacitors | 100 µF low-ESR + 2 × 2.2 µF ceramic"
 		(exclude_from_sim no)
 		(at 68.58 185.42 0)
 		(effects
@@ -4203,7 +4203,7 @@
 		)
 		(uuid "8590f018-19a9-454d-97b9-749f75093dd7")
 	)
-	(text "J1: Pin 1 Plus innen, Pin 2 Masse, Pin 3 Schaltkontakt."
+	(text "J1: pin 1 center positive, pin 2 ground, pin 3 switch contact."
 		(exclude_from_sim no)
 		(at 20.32 64.77 0)
 		(effects
@@ -4214,7 +4214,7 @@
 		)
 		(uuid "86ae1d8b-5b57-457f-949d-527b881d2a4c")
 	)
-	(text "Lastbudget der Analogschienen mit vier Ausgangskanälen prüfen."
+	(text "Check the load budget before adding analog output stages."
 		(exclude_from_sim no)
 		(at 87.63 328.93 0)
 		(effects
@@ -4225,7 +4225,7 @@
 		)
 		(uuid "8e9e3327-dae7-407f-abd0-d1d6a8e017b1")
 	)
-	(text "GND als Bezug. VDC_BRIDGE nominal 31,9 V."
+	(text "Measure against GND. Nominal DC bus: 31.9 V."
 		(exclude_from_sim no)
 		(at 24 380 0)
 		(effects
@@ -4236,7 +4236,7 @@
 		)
 		(uuid "a043c82a-6782-42f6-8016-08e578cf5e06")
 	)
-	(text "Messpads / Versorgung"
+	(text "Supply test pads"
 		(exclude_from_sim no)
 		(at 21 350 0)
 		(effects
@@ -4247,7 +4247,7 @@
 		)
 		(uuid "b50ef6f1-8bb3-409d-9828-27827a98625c")
 	)
-	(text "03   Abwärtsregler | +3V3"
+	(text "Buck regulator | +3.3 V"
 		(exclude_from_sim no)
 		(at 245.11 33.02 0)
 		(effects
@@ -7909,65 +7909,6 @@
 			(justify right bottom)
 		)
 		(uuid "fd83651f-ce09-4992-9428-cd14e7f478c1")
-	)
-	(hierarchical_label "GND"
-		(shape input)
-		(at 143.51 33.02 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "299f271e-93ca-4e93-9060-1be2f3cebf7f")
-	)
-	(hierarchical_label "+12VA"
-		(shape input)
-		(at 190.5 33.02 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "ce046817-bffb-4fab-9982-e0b9f2abc4cb")
-		(property "+12VA" ""
-			(at 190.5 34.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-			)
-		)
-	)
-	(hierarchical_label "-12VA"
-		(shape input)
-		(at 200.66 33.02 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "f3d297ba-d414-4982-8bc6-ce2905fcfbee")
-		(property "-12VA" ""
-			(at 200.66 34.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-			)
-		)
 	)
 	(symbol
 		(lib_id "power:+3V3")
