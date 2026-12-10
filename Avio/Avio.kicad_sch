@@ -7,7 +7,107 @@
 	(title_block
 		(title "AVIO | System overview")
 	)
-	(lib_symbols)
+	(lib_symbols
+		(symbol "Mechanical:MountingHole"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole"
+				(at 0 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mounting Hole without connection"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
 	(text "AVIO | System overview"
 		(exclude_from_sim no)
 		(at 17.78 22.86 0)
@@ -19,7 +119,7 @@
 		)
 		(uuid "182d6985-7460-49c5-95ec-2b7d7f7169b6")
 	)
-	(text "Potentiometer, switches and serial expansion"
+	(text "4.7 kΩ pull-ups for DAC I²C"
 		(exclude_from_sim no)
 		(at 195.58 148.59 0)
 		(effects
@@ -30,7 +130,7 @@
 		)
 		(uuid "1dbd6946-989a-4d7a-85cc-2f429d3131e4")
 	)
-	(text "Optional switched loads and front-panel controls"
+	(text "One switched load channel and DAC pull-ups"
 		(exclude_from_sim no)
 		(at 17.78 113.03 0)
 		(effects
@@ -40,17 +140,6 @@
 			(justify left)
 		)
 		(uuid "28fd9132-f06c-4a07-8d27-0c58ddd3574b")
-	)
-	(text "500 mA DC load channel 3"
-		(exclude_from_sim no)
-		(at 106.68 148.59 0)
-		(effects
-			(font
-				(size 1.12 1.12)
-			)
-			(justify left)
-		)
-		(uuid "6286e8b5-48cc-43c9-ba68-63daeb991ebd")
 	)
 	(text "Bench driver for vintage aircraft instruments"
 		(exclude_from_sim no)
@@ -170,38 +259,6 @@
 		)
 		(uuid "adc305ce-0e4a-4b0c-a4db-063046e0cddd")
 	)
-	(wire
-		(pts
-			(xy 139.7 127) (xy 139.7 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f4a570ac-2360-4f3b-adfa-357039f7b583")
-	)
-	(global_label "DOUT_3_CMD"
-		(shape input)
-		(at 139.7 121.92 90)
-		(effects
-			(font
-				(size 1.03 1.03)
-			)
-			(justify left)
-		)
-		(uuid "a8d394a1-493f-4426-8418-f8cd533fc283")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 139.7 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.05 1.05)
-				)
-			)
-		)
-	)
 	(global_label "DOUT_1_CMD"
 		(shape input)
 		(at 50.8 121.92 90)
@@ -220,6 +277,310 @@
 			(effects
 				(font
 					(size 1.05 1.05)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 171.45 107.95 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0ff4e440-bab3-4f4b-a9a1-269d2344d88b")
+		(property "Reference" "H4"
+			(at 173.99 106.6799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 173.99 109.2199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad"
+			(at 171.45 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 171.45 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 171.45 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Avio"
+				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be"
+					(reference "H4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 154.94 106.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "838b0889-bf4b-4baa-89c7-3140a6b302d9")
+		(property "Reference" "H3"
+			(at 157.48 105.4099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 157.48 107.9499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad"
+			(at 154.94 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 154.94 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 154.94 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Avio"
+				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be"
+					(reference "H3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 116.84 106.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8530636c-c813-4606-9183-1bc396260042")
+		(property "Reference" "H1"
+			(at 119.38 105.4099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 119.38 107.9499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad"
+			(at 116.84 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 116.84 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 116.84 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Avio"
+				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be"
+					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 137.16 106.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c670fe97-78eb-4155-8eb0-d70016267ba8")
+		(property "Reference" "H2"
+			(at 139.7 105.4099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 139.7 107.9499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad"
+			(at 137.16 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 137.16 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Avio"
+				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be"
+					(reference "H2")
+					(unit 1)
 				)
 			)
 		)
@@ -295,7 +656,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "55b7d462-a8b1-48ad-9dd1-abbf3e97db12")
-		(property "Sheetname" "09_Expansion"
+		(property "Sheetname" "09_I2C_Pullups"
 			(at 195.58 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -419,8 +780,8 @@
 		)
 	)
 	(sheet
-		(at 106.68 127)
-		(size 73.66 15.24)
+		(at 17.78 90.17)
+		(size 73.66 10.16)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -432,9 +793,9 @@
 		(fill
 			(color 0 0 0 0)
 		)
-		(uuid "d69ee93e-114e-4284-852c-1f792d59b7f3")
-		(property "Sheetname" "07_DigitalOutput_CH3"
-			(at 106.68 125.73 0)
+		(uuid "e15b8546-f053-4ae5-af7c-c60240810213")
+		(property "Sheetname" "05_DAC"
+			(at 17.78 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -444,8 +805,8 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "07_DigitalOutput.kicad_sch"
-			(at 106.68 143.51 0)
+		(property "Sheetfile" "05_DAC.kicad_sch"
+			(at 17.78 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -456,20 +817,10 @@
 				(justify left top)
 			)
 		)
-		(pin "CMD" input
-			(at 139.7 127 90)
-			(uuid "cc64c032-dbb6-4b0f-a686-f9dc4f157021")
-			(effects
-				(font
-					(size 1.05 1.05)
-				)
-				(justify left)
-			)
-		)
 		(instances
 			(project "Avio"
 				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be"
-					(page "6")
+					(page "8")
 				)
 			)
 		)
@@ -516,52 +867,6 @@
 			(project "Avio"
 				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be"
 					(page "3")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 17.78 90.17)
-		(size 73.66 10.16)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(stroke
-			(width 0.254)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "e15b8546-f053-4ae5-af7c-c60240810213")
-		(property "Sheetname" "05_DAC"
-			(at 17.78 88.9 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.35 1.35)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "05_DAC.kicad_sch"
-			(at 17.78 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "Avio"
-				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be"
-					(page "8")
 				)
 			)
 		)

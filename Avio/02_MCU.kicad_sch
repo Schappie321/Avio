@@ -2120,7 +2120,7 @@
 		)
 		(uuid "273ec5a9-9a8b-460a-894e-9ae4016e0126")
 	)
-	(text "The bridge shares SPI with the planned DAC. Each has a separate chip select."
+	(text "The DRV8316R is configured over SPI."
 		(exclude_from_sim no)
 		(at 22.86 162.56 0)
 		(effects
@@ -2131,7 +2131,7 @@
 		)
 		(uuid "2a49ff54-5bda-4a5d-b89f-0196e4540dbc")
 	)
-	(text "A6/A7: current-sense ADC inputs. A4/A5: 3.3 V I²C expansion."
+	(text "A6/A7: current-sense ADC inputs. A4/A5: 3.3 V I²C DAC bus."
 		(exclude_from_sim no)
 		(at 22.86 181.61 0)
 		(effects
@@ -2263,7 +2263,7 @@
 		)
 		(uuid "d514a943-b82f-4534-8b64-e092824f93b6")
 	)
-	(text "DOUT_1 and DOUT_3 drive the two installed load channels. DOUT_4 is reserved."
+	(text "DOUT_1 drives the switched load channel."
 		(exclude_from_sim no)
 		(at 22.86 175.26 0)
 		(effects
@@ -2274,7 +2274,7 @@
 		)
 		(uuid "e1fc02af-c3f6-4ab3-a0e0-35cf6605181a")
 	)
-	(text "Planned DAC80504: VDD on AVIO +5 V, VIO on AVIO +3V3."
+	(text "DAC60502: I²C and +3.3 V supply."
 		(exclude_from_sim no)
 		(at 22.86 168.91 0)
 		(effects
@@ -2333,6 +2333,10 @@
 		(uuid "c5fa4c28-2664-41a7-a1f5-9dc488b70c88")
 	)
 	(no_connect
+		(at 100.33 100.33)
+		(uuid "06a0143f-deb9-4cda-b9c9-b274e222bf83")
+	)
+	(no_connect
 		(at 100.33 82.55)
 		(uuid "08eb6a2f-b51d-474e-bdac-4fa912eabbc3")
 	)
@@ -2341,16 +2345,28 @@
 		(uuid "133b744e-71bc-4d35-b781-1d00a9cc6849")
 	)
 	(no_connect
+		(at 64.77 82.55)
+		(uuid "8701f3b9-0632-48f4-ac28-e93256a916c1")
+	)
+	(no_connect
 		(at 100.33 77.47)
 		(uuid "8c8d40ee-d5a2-404d-b71d-0c399466d4af")
+	)
+	(no_connect
+		(at 100.33 97.79)
+		(uuid "91e58076-05ac-477e-94eb-cd4c1b564e05")
 	)
 	(no_connect
 		(at 100.33 87.63)
 		(uuid "9b79cde6-10a2-456e-8d98-e3765de8ba49")
 	)
 	(no_connect
-		(at 100.33 74.93)
-		(uuid "d8f3f18c-1663-4fd8-84f9-8f45a4eb8876")
+		(at 64.77 100.33)
+		(uuid "b59f5849-a327-4c62-8658-f61d64407939")
+	)
+	(no_connect
+		(at 64.77 80.01)
+		(uuid "c0dc5b23-0754-4969-9514-8cf254cf7b6f")
 	)
 	(wire
 		(pts
@@ -2414,16 +2430,6 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 100.33) (xy 110.49 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1d9c1410-d7c2-47d1-961d-4a9d307aee02")
-	)
-	(wire
-		(pts
 			(xy 378.46 173.99) (xy 378.46 179.07)
 		)
 		(stroke
@@ -2441,16 +2447,6 @@
 			(type default)
 		)
 		(uuid "231722a7-eff9-4efd-97c1-3bcad9f59973")
-	)
-	(wire
-		(pts
-			(xy 64.77 100.33) (xy 54.61 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "273dd2af-8652-4ac4-be62-93a51d7e2f3b")
 	)
 	(wire
 		(pts
@@ -2494,6 +2490,16 @@
 	)
 	(wire
 		(pts
+			(xy 100.33 74.93) (xy 102.87 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39737fd6-621a-48cb-a16b-8b71fa8382c1")
+	)
+	(wire
+		(pts
 			(xy 312.42 66.04) (xy 350.52 66.04)
 		)
 		(stroke
@@ -2514,16 +2520,6 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 105.41) (xy 246.38 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "40c8641c-133a-49c7-b146-3fe6e00b06ae")
-	)
-	(wire
-		(pts
 			(xy 223.52 57.15) (xy 246.38 57.15)
 		)
 		(stroke
@@ -2541,16 +2537,6 @@
 			(type default)
 		)
 		(uuid "491585fd-7af6-4c6e-a8ee-5124ce6fb361")
-	)
-	(wire
-		(pts
-			(xy 100.33 97.79) (xy 110.49 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5035edb6-d8e0-459e-8516-262a1c5b8614")
 	)
 	(wire
 		(pts
@@ -2621,16 +2607,6 @@
 			(type default)
 		)
 		(uuid "5cea9c49-5710-4b6a-9236-f11aa95076da")
-	)
-	(wire
-		(pts
-			(xy 246.38 113.03) (xy 246.38 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5d8ca0ce-06e4-4424-baa0-030f7c61392b")
 	)
 	(wire
 		(pts
@@ -2724,16 +2700,6 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 82.55) (xy 54.61 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "726bc96f-70bc-4ce0-8fa3-1177590da0d3")
-	)
-	(wire
-		(pts
 			(xy 64.77 110.49) (xy 54.61 110.49)
 		)
 		(stroke
@@ -2751,16 +2717,6 @@
 			(type default)
 		)
 		(uuid "7e58a5f4-14ec-4f3e-a2f3-66f7931dcf81")
-	)
-	(wire
-		(pts
-			(xy 64.77 80.01) (xy 54.61 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "822efc99-9aa8-4280-8397-85e7540c23ac")
 	)
 	(wire
 		(pts
@@ -2931,6 +2887,16 @@
 			(type default)
 		)
 		(uuid "d15ce629-cc85-4070-ad08-9e935f1e7047")
+	)
+	(wire
+		(pts
+			(xy 102.87 74.93) (xy 102.87 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d24ddc36-559d-4863-8427-d93415121050")
 	)
 	(wire
 		(pts
@@ -3368,28 +3334,6 @@
 			)
 		)
 	)
-	(global_label "DAC_nCS"
-		(shape output)
-		(at 54.61 100.33 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right)
-		)
-		(uuid "6f196853-fb35-48d3-9413-1fdcd209e5b7")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 54.61 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "EXP_I2C_SDA"
 		(shape bidirectional)
 		(at 110.49 105.41 0)
@@ -3434,50 +3378,6 @@
 			)
 		)
 	)
-	(global_label "DOUT_4_CMD"
-		(shape output)
-		(at 110.49 100.33 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left)
-		)
-		(uuid "7fb42415-aa2e-4dc3-bc9c-de2d41a84c65")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 110.49 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "EXP_UART_TX"
-		(shape output)
-		(at 54.61 82.55 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right)
-		)
-		(uuid "8c496d11-a963-472f-b445-0ab91af0779b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 54.61 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "DRV_nCS"
 		(shape passive)
 		(at 223.52 118.11 0)
@@ -3490,28 +3390,6 @@
 		(uuid "8f1a7196-c675-4757-8a0a-5acf14bd1b8e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 223.52 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "DAC_nCS"
-		(shape passive)
-		(at 246.38 118.11 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left)
-		)
-		(uuid "a94b8afa-a945-4c31-9569-7712e75d9869")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 246.38 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3654,28 +3532,6 @@
 			)
 		)
 	)
-	(global_label "DOUT_3_CMD"
-		(shape output)
-		(at 110.49 97.79 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left)
-		)
-		(uuid "e3b8a7d4-f8d9-455d-9e84-18cca3aab516")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 110.49 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "DRV_PWM_B"
 		(shape output)
 		(at 54.61 87.63 180)
@@ -3738,104 +3594,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "EXP_UART_RX"
-		(shape input)
-		(at 54.61 80.01 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right)
-		)
-		(uuid "fef036df-10f7-438a-9119-f02c7e59090b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 54.61 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 246.38 100.33 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "02d2ce6f-1aa5-4e32-987e-cdfa1b9a6c4a")
-		(property "Reference" "#PWR0210"
-			(at 246.38 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 246.38 96.33 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 246.38 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 246.38 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 246.38 100.33 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0b916af4-4d25-4691-adf0-1766a94a8be5")
-		)
-		(instances
-			(project "Avio"
-				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be/f25df91e-27a8-4b4f-8b00-3926a239f30d"
-					(reference "#PWR0210")
-					(unit 1)
 				)
 			)
 		)
@@ -4674,86 +4432,6 @@
 			(project "Avio"
 				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be/f25df91e-27a8-4b4f-8b00-3926a239f30d"
 					(reference "#PWR29001")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 246.38 109.22 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "589237f1-e923-464a-a25b-263ee4dd5893")
-		(property "Reference" "R205"
-			(at 248.92 108.12 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 248.92 110.32 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 246.38 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 246.38 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 246.38 109.22 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cc6944f9-38d6-4f32-b352-ec14a0a45cb2")
-		)
-		(pin "2"
-			(uuid "43100835-db5a-48ea-99d2-d4a6835dcdcf")
-		)
-		(instances
-			(project "Avio"
-				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be/f25df91e-27a8-4b4f-8b00-3926a239f30d"
-					(reference "R205")
 					(unit 1)
 				)
 			)
@@ -6318,6 +5996,82 @@
 			(project "Avio"
 				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be/f25df91e-27a8-4b4f-8b00-3926a239f30d"
 					(reference "#FLG0201")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 102.87 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cfdaab9a-1a1e-47c6-8ef7-128976bba6cc")
+		(property "Reference" "#PWR0210"
+			(at 102.87 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 102.87 69.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 102.87 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 102.87 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 102.87 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "73710d7c-9598-437e-81c7-f42bcb48d93b")
+		)
+		(instances
+			(project "Avio"
+				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be/f25df91e-27a8-4b4f-8b00-3926a239f30d"
+					(reference "#PWR0210")
 					(unit 1)
 				)
 			)

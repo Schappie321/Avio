@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.8,
-          "height": 1.27,
-          "width": 2.54
+          "drill": 3.2,
+          "height": 6.4,
+          "width": 6.4
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -659,7 +659,7 @@
         "uuid": "f09e6a85-fab3-401b-88b6-9e0255b257be"
       }
     ],
-    "used_designators": "",
+    "used_designators": "#PWR210,H1-4",
     "variants": []
   },
   "sheets": [
@@ -684,12 +684,12 @@
       "07_DigitalOutput_CH1"
     ],
     [
-      "d69ee93e-114e-4284-852c-1f792d59b7f3",
-      "07_DigitalOutput_CH3"
+      "55b7d462-a8b1-48ad-9dd1-abbf3e97db12",
+      "09_I2C_Pullups"
     ],
     [
-      "55b7d462-a8b1-48ad-9dd1-abbf3e97db12",
-      "09_Expansion"
+      "e15b8546-f053-4ae5-af7c-c60240810213",
+      "05_DAC"
     ]
   ],
   "text_variables": {},

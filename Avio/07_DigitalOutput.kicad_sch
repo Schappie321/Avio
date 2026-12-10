@@ -2337,10 +2337,6 @@
 					(reference "#PWR07081")
 					(unit 1)
 				)
-				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be/d69ee93e-114e-4284-852c-1f792d59b7f3"
-					(reference "#PWR07083")
-					(unit 1)
-				)
 			)
 		)
 	)
@@ -2421,10 +2417,6 @@
 					(reference "R702")
 					(unit 1)
 				)
-				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be/d69ee93e-114e-4284-852c-1f792d59b7f3"
-					(reference "R722")
-					(unit 1)
-				)
 			)
 		)
 	)
@@ -2501,10 +2493,6 @@
 			(project "Avio"
 				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be/417171ce-a36d-4b38-bcf6-43f78efe600c"
 					(reference "D701")
-					(unit 1)
-				)
-				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be/d69ee93e-114e-4284-852c-1f792d59b7f3"
-					(reference "D721")
 					(unit 1)
 				)
 			)
@@ -2587,10 +2575,6 @@
 					(reference "C702")
 					(unit 1)
 				)
-				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be/d69ee93e-114e-4284-852c-1f792d59b7f3"
-					(reference "C722")
-					(unit 1)
-				)
 			)
 		)
 	)
@@ -2667,10 +2651,6 @@
 					(reference "#PWR07061")
 					(unit 1)
 				)
-				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be/d69ee93e-114e-4284-852c-1f792d59b7f3"
-					(reference "#PWR07063")
-					(unit 1)
-				)
 			)
 		)
 	)
@@ -2745,10 +2725,6 @@
 			(project "Avio"
 				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be/417171ce-a36d-4b38-bcf6-43f78efe600c"
 					(reference "#PWR07051")
-					(unit 1)
-				)
-				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be/d69ee93e-114e-4284-852c-1f792d59b7f3"
-					(reference "#PWR07053")
 					(unit 1)
 				)
 			)
@@ -2838,10 +2814,6 @@
 					(reference "U701")
 					(unit 1)
 				)
-				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be/d69ee93e-114e-4284-852c-1f792d59b7f3"
-					(reference "U721")
-					(unit 1)
-				)
 			)
 		)
 	)
@@ -2916,10 +2888,6 @@
 			(project "Avio"
 				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be/417171ce-a36d-4b38-bcf6-43f78efe600c"
 					(reference "#PWR07121")
-					(unit 1)
-				)
-				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be/d69ee93e-114e-4284-852c-1f792d59b7f3"
-					(reference "#PWR07123")
 					(unit 1)
 				)
 			)
@@ -2998,10 +2966,6 @@
 					(reference "#PWR07021")
 					(unit 1)
 				)
-				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be/d69ee93e-114e-4284-852c-1f792d59b7f3"
-					(reference "#PWR07023")
-					(unit 1)
-				)
 			)
 		)
 	)
@@ -3078,10 +3042,6 @@
 					(reference "#PWR07091")
 					(unit 1)
 				)
-				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be/d69ee93e-114e-4284-852c-1f792d59b7f3"
-					(reference "#PWR07093")
-					(unit 1)
-				)
 			)
 		)
 	)
@@ -3156,10 +3116,6 @@
 			(project "Avio"
 				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be/417171ce-a36d-4b38-bcf6-43f78efe600c"
 					(reference "#PWR07071")
-					(unit 1)
-				)
-				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be/d69ee93e-114e-4284-852c-1f792d59b7f3"
-					(reference "#PWR07073")
 					(unit 1)
 				)
 			)
@@ -3242,10 +3198,6 @@
 					(reference "R703")
 					(unit 1)
 				)
-				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be/d69ee93e-114e-4284-852c-1f792d59b7f3"
-					(reference "R723")
-					(unit 1)
-				)
 			)
 		)
 	)
@@ -3324,10 +3276,6 @@
 			(project "Avio"
 				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be/417171ce-a36d-4b38-bcf6-43f78efe600c"
 					(reference "C701")
-					(unit 1)
-				)
-				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be/d69ee93e-114e-4284-852c-1f792d59b7f3"
-					(reference "C721")
 					(unit 1)
 				)
 			)
@@ -3413,10 +3361,6 @@
 					(reference "Q701")
 					(unit 1)
 				)
-				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be/d69ee93e-114e-4284-852c-1f792d59b7f3"
-					(reference "Q721")
-					(unit 1)
-				)
 			)
 		)
 	)
@@ -3493,10 +3437,6 @@
 					(reference "#PWR07111")
 					(unit 1)
 				)
-				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be/d69ee93e-114e-4284-852c-1f792d59b7f3"
-					(reference "#PWR07113")
-					(unit 1)
-				)
 			)
 		)
 	)
@@ -3571,10 +3511,6 @@
 			(project "Avio"
 				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be/417171ce-a36d-4b38-bcf6-43f78efe600c"
 					(reference "#PWR07031")
-					(unit 1)
-				)
-				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be/d69ee93e-114e-4284-852c-1f792d59b7f3"
-					(reference "#PWR07033")
 					(unit 1)
 				)
 			)
@@ -3657,10 +3593,6 @@
 					(reference "R701")
 					(unit 1)
 				)
-				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be/d69ee93e-114e-4284-852c-1f792d59b7f3"
-					(reference "R721")
-					(unit 1)
-				)
 			)
 		)
 	)
@@ -3735,10 +3667,6 @@
 			(project "Avio"
 				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be/417171ce-a36d-4b38-bcf6-43f78efe600c"
 					(reference "#PWR07011")
-					(unit 1)
-				)
-				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be/d69ee93e-114e-4284-852c-1f792d59b7f3"
-					(reference "#PWR07013")
 					(unit 1)
 				)
 			)
@@ -3822,10 +3750,6 @@
 					(reference "JP701")
 					(unit 1)
 				)
-				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be/d69ee93e-114e-4284-852c-1f792d59b7f3"
-					(reference "JP721")
-					(unit 1)
-				)
 			)
 		)
 	)
@@ -3904,10 +3828,6 @@
 					(reference "J701")
 					(unit 1)
 				)
-				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be/d69ee93e-114e-4284-852c-1f792d59b7f3"
-					(reference "J721")
-					(unit 1)
-				)
 			)
 		)
 	)
@@ -3984,10 +3904,6 @@
 					(reference "#PWR07041")
 					(unit 1)
 				)
-				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be/d69ee93e-114e-4284-852c-1f792d59b7f3"
-					(reference "#PWR07043")
-					(unit 1)
-				)
 			)
 		)
 	)
@@ -4062,10 +3978,6 @@
 			(project "Avio"
 				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be/417171ce-a36d-4b38-bcf6-43f78efe600c"
 					(reference "#PWR07101")
-					(unit 1)
-				)
-				(path "/f09e6a85-fab3-401b-88b6-9e0255b257be/d69ee93e-114e-4284-852c-1f792d59b7f3"
-					(reference "#PWR07103")
 					(unit 1)
 				)
 			)
