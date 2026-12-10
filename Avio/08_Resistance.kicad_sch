@@ -1,0 +1,30 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "015e2c21-c53a-47ee-951d-1405e2a51563")
+	(paper "A4")
+	(lib_symbols)
+	(text "Widerstandsfunktion / optional"
+		(exclude_from_sim no)
+		(at 20.32 38.1 0)
+		(effects
+			(font
+				(size 1.52 1.52)
+			)
+			(justify left)
+		)
+		(uuid "1092b643-22c8-4e0a-9f19-7b3d08af95ef")
+	)
+	(text "08_Resistance"
+		(exclude_from_sim no)
+		(at 20.32 22.86 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+			(justify left)
+		)
+		(uuid "b3ea4a13-ca0d-4680-b681-bfe0ab7720de")
+	)
+)

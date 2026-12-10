@@ -1,0 +1,30 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "a584a74c-f63e-401f-af93-693f52a68d53")
+	(paper "A4")
+	(lib_symbols)
+	(text "DAC80504"
+		(exclude_from_sim no)
+		(at 20.32 38.1 0)
+		(effects
+			(font
+				(size 1.52 1.52)
+			)
+			(justify left)
+		)
+		(uuid "28abc0aa-2d66-431d-9d73-4753a97732dc")
+	)
+	(text "05_DAC"
+		(exclude_from_sim no)
+		(at 20.32 22.86 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+			(justify left)
+		)
+		(uuid "f1b60982-fecd-4c49-8eda-4bf61c869ca9")
+	)
+)

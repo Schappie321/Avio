@@ -1,0 +1,30 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "0b13d8f3-c72f-42b5-ba11-50704039e157")
+	(paper "A4")
+	(lib_symbols)
+	(text "Messung und Schutz"
+		(exclude_from_sim no)
+		(at 20.32 38.1 0)
+		(effects
+			(font
+				(size 1.52 1.52)
+			)
+			(justify left)
+		)
+		(uuid "31596910-9141-4a6f-b46e-34cab40e43ca")
+	)
+	(text "04_Measurement_Protection"
+		(exclude_from_sim no)
+		(at 20.32 22.86 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+			(justify left)
+		)
+		(uuid "48b1e11f-f376-4f9c-b8c4-3d0b174985de")
+	)
+)

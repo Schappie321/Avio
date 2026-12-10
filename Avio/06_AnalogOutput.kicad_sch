@@ -1,0 +1,30 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "99bd6211-ad78-4da8-b8b9-3afaa714c9b7")
+	(paper "A4")
+	(lib_symbols)
+	(text "06_AnalogOutput"
+		(exclude_from_sim no)
+		(at 20.32 22.86 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+			(justify left)
+		)
+		(uuid "1fca5460-57cf-4c79-9fc8-b9695c7ff873")
+	)
+	(text "Kanalvorlage / ±10 V und ±100 mV / Thermoelementsimulation"
+		(exclude_from_sim no)
+		(at 20.32 38.1 0)
+		(effects
+			(font
+				(size 1.52 1.52)
+			)
+			(justify left)
+		)
+		(uuid "851c4c6e-3602-4432-b90f-42c0c163dcb6")
+	)
+)

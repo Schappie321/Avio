@@ -1,0 +1,30 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "040eb52a-e07c-49a1-ad64-895cb2e1b281")
+	(paper "A4")
+	(lib_symbols)
+	(text "Reserve / geplanter Digitalausgang"
+		(exclude_from_sim no)
+		(at 20.32 38.1 0)
+		(effects
+			(font
+				(size 1.52 1.52)
+			)
+			(justify left)
+		)
+		(uuid "5224fb05-b3f9-4ce5-b1ae-e4c617faa6b4")
+	)
+	(text "07_DigitalOutput"
+		(exclude_from_sim no)
+		(at 20.32 22.86 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+			(justify left)
+		)
+		(uuid "f7ee6214-3e8c-430b-ad60-86c98ca6b8ad")
+	)
+)

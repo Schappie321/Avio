@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "Avio_Library") (type "KiCad") (uri "${KIPRJMOD}/../Library/Avio_Library.kicad_sym") (options "") (descr "AVIO project symbols"))
+)
