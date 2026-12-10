@@ -1,0 +1,6 @@
+(version 1)
+
+(rule "Nano underside resistors"
+  (condition "(A.Reference == 'U201' && (B.Reference == 'R201' || B.Reference == 'R202' || B.Reference == 'R203' || B.Reference == 'R204' || B.Reference == 'R302' || B.Reference == 'R902' || B.Reference == 'R903')) || (B.Reference == 'U201' && (A.Reference == 'R201' || A.Reference == 'R202' || A.Reference == 'R203' || A.Reference == 'R204' || A.Reference == 'R302' || A.Reference == 'R902' || A.Reference == 'R903'))")
+  (constraint courtyard_clearance (min 0 mm))
+  (severity ignore))
