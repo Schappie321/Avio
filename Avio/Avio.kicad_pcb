@@ -141,14 +141,14 @@
 			(sketchpadsonfab no)
 			(plotpadnumbers no)
 			(hidednponfab no)
-			(sketchdnponfab yes)
-			(crossoutdnponfab yes)
+			(sketchdnponfab no)
+			(crossoutdnponfab no)
 			(subtractmaskfromsilk no)
 			(outputformat 1)
 			(mirror no)
-			(drillshape 1)
+			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "")
+			(outputdirectory "ProductionFiles/")
 		)
 	)
 	(footprint "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
@@ -902,7 +902,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R503"
-			(at 3.6 0 90)
+			(at 3.4 -0.6 270)
 			(layer "F.SilkS")
 			(uuid "d89f9460-5475-472e-8494-05509750595e")
 			(effects
@@ -1060,7 +1060,7 @@
 		(descr "SMD pad as test Point, diameter 2.0mm")
 		(tags "test point SMD pad")
 		(property "Reference" "TP303"
-			(at 0 -1.998 0)
+			(at -3.937668 -0.026908 0)
 			(layer "F.SilkS")
 			(uuid "bf5a30b2-34cb-47e1-8e6f-cfd5b89c1916")
 			(effects
@@ -2808,7 +2808,7 @@
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C503"
-			(at 4.6 -0.05 90)
+			(at -0.2 -1.55 90)
 			(layer "F.SilkS")
 			(uuid "a7146280-ff4c-4302-b69c-584eb7d79fe7")
 			(effects
@@ -7283,7 +7283,7 @@
 		(descr "Through hole straight pin header, 1x02, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x02 2.54mm single row")
 		(property "Reference" "J502"
-			(at 0 -2.38 0)
+			(at 0 -2.325 0)
 			(layer "F.SilkS")
 			(uuid "6b07be84-3188-41e7-997d-b016a5884764")
 			(effects
@@ -10999,7 +10999,7 @@
 		(descr "SMD pad as test Point, diameter 2.0mm")
 		(tags "test point SMD pad")
 		(property "Reference" "TP302"
-			(at 0 -1.998 0)
+			(at -3.837668 -0.030622 0)
 			(layer "F.SilkS")
 			(uuid "05603ff7-e8d0-43cc-965c-3beb57e29911")
 			(effects
@@ -15372,7 +15372,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R504"
-			(at 4 0.05 90)
+			(at 0.3 1.75 90)
 			(layer "F.SilkS")
 			(uuid "c3ff5f2f-b7c1-43bc-8868-37d394df2dbb")
 			(effects
@@ -27189,7 +27189,7 @@
 		(descr "SMD pad as test Point, diameter 2.0mm")
 		(tags "test point SMD pad")
 		(property "Reference" "TP304"
-			(at 0 -1.998 0)
+			(at -3.837668 -0.003648 0)
 			(layer "F.SilkS")
 			(uuid "f4d00c9b-f0c2-4b02-a058-8593bf2587af")
 			(effects
@@ -27777,6 +27777,42 @@
 		(fill no)
 		(layer "Edge.Cuts")
 		(uuid "c4f2d27b-f02d-427b-8783-0ea237419ced")
+	)
+	(gr_text "@{vcsbranch()}\n@{vcsidentifier(8)}@{vcsdirtysuffix()}"
+		(at 90.1 128.9 -0)
+		(layer "F.SilkS")
+		(uuid "00179563-976c-421b-974b-98710517f824")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.18)
+			)
+		)
+	)
+	(gr_text "Julius Schapdick 2026"
+		(at 158.1 94.1 90)
+		(layer "F.SilkS")
+		(uuid "e554ec02-4955-47a2-bd87-bcfd2f4ea6f8")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "Avio"
+		(at 87.7 125.3 -0)
+		(layer "F.SilkS")
+		(uuid "3ee77063-ee14-44b9-8936-398cba997d91")
+		(effects
+			(font
+				(size 2.4 2.4)
+				(thickness 0.38)
+				(italic yes)
+			)
+		)
 	)
 	(segment
 		(start 121.95 109.5)
