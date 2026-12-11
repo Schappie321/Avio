@@ -27779,7 +27779,7 @@
 		(uuid "c4f2d27b-f02d-427b-8783-0ea237419ced")
 	)
 	(gr_text "@{vcsbranch()}\n@{vcsidentifier(8)}@{vcsdirtysuffix()}"
-		(at 90.1 128.9 -0)
+		(at 90.1 128.9 0)
 		(layer "F.SilkS")
 		(uuid "00179563-976c-421b-974b-98710517f824")
 		(effects
